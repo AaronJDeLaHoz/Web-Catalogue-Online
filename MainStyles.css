@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #1a1838 0%, #531e86 100%);
+    min-height: 100vh;
+}
+
+.NavBar_Main {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #1a1838cc 0%, #531e86cc 100%);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 0.5px solid #552e76;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+.NavBar_Container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.NavBar_List {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 600px; /* Ajusta según tu diseño */
+    list-style: none;
+    padding: 0 16px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.NavBar_List_Item {
+    display: flex;
+    align-items: center;
+}
+
+.NavBar_Logo {
+    width: 50px;
+    height: 50px;
+    padding: 6px;
+}
+
+.Brand-title-img {
+    width: 160px; /* Ajusta el tamaño según tu imagen */
+    height: auto;
+    display: block;
+    margin-bottom: 2px;
+    margin-left: 0px;
+}
+.Brand-subtitle {
+    color: #d8b4fe;
+    font-size: 0.95em;
+    margin-top: 2px;
+    margin-left: 0px;
+    margin-left: 15px;
+}
+
+.NavBar_MenuBtn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2em;
+    cursor: pointer;
+    margin-left: 10px;
+    padding: 4px 8px;
+    transition: background 0.2s;
+}
